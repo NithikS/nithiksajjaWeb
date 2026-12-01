@@ -3,6 +3,7 @@ import SSNLogo from "../assets/SSNLogo.png"
 import recipesLogo from "../assets/recipesLogo.png"
 import HSRLogo from "../assets/HSRLogo.png"
 import RRLogo from "../assets/royal_rumble_logo.png"
+import spellboundLogo from "../assets/spellboundLogo.jpg"
 import Card from '../components/Card'
 import PageHeader from '../components/PageHeader'
 import CardSection from '../components/CardSection'
@@ -24,6 +25,7 @@ const websites = () => {
                             disc={"School News Website for HSE High School"} 
                             link={"https://www.southeasternmedianetwork.com/"} 
                             btnText={"Visit Website"}
+                            tools={["WordPress", "SNO", "Elementor"]}
                         />
                         {/* Website 2 */}
                         <Card 
@@ -32,6 +34,7 @@ const websites = () => {
                             disc={"School Sports News Website for HSE High School"} 
                             link={"https://southeasternsportsnetwork.com/"} 
                             btnText={"Visit Website"}
+                            tools={["WordPress", "SNO", "Elementor"]}
                         />
                         {/* Website 3 */}
                         <Card
@@ -41,6 +44,7 @@ const websites = () => {
                             link={"/projects/royal-rumble"}
                             btnText={"Read Case Study"}
                             target_={''}
+                            tools={["Next.js", "TypeScript", "NeonDB (Postgres)", "Drizzle ORM", "Auth.js", "Bootstrap 5", "Vercel"]}
                         />
                     </>
                 }/>
@@ -53,14 +57,25 @@ const websites = () => {
                             disc={"Information Website for Hoosier State Relays (HSR)"} 
                             link={"https://hsr.iatccc.org/"} 
                             btnText={"Visit Website"}
+                            tools={["WordPress", "Elementor"]}
                         />
                         {/* Website 5 */}
+                        <Card 
+                            iconHTML={<div className="d-flex justify-content-center"><img src={spellboundLogo} alt="Spellbound Spelling Logo" className="website-icon website-icon-wide" /></div>} 
+                            title={"Spellbound Spelling"} 
+                            disc={"Information Website for Spelling to Communicate program by Dr. Meg D'Amico"} 
+                            link={"https://spellboundspelling.com/"} 
+                            btnText={"Visit Website"}
+                            tools={["WordPress", "Elementor"]}
+                        />
+                        {/* Website 6 */}
                         <Card 
                             iconHTML={<div className="d-flex justify-content-center"><img src={recipesLogo} alt="NithikSajjaRecipesLogo" className="website-icon" /></div>} 
                             title={"Nithik Sajja Recipes"} 
                             disc={'"Delicious recipes that reflect my passion for cooking"'} 
                             link={"https://recipes.nithiksajja.com/"} 
                             btnText={"Work In Progress"}
+                            tools={["React", "Vite"]}
                         />
                     </>
                 }/>

@@ -132,6 +132,24 @@ body {
   transform: scale(1.05);
 }
 
+/* Wide (banner-style) logos on project cards */
+.website-icon-wide {
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 0.5rem;
+}
+
+/* Tools used badges on project cards */
+.card-tool-badge {
+  border: 2px solid var(--primary-logo-color-dark);
+  color: var(--primary-logo-color-dark);
+  border-radius: 1rem;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
 /* Links */
 .social-icon {
   font-size: 4rem;

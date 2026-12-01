@@ -165,7 +165,7 @@ export default function MentorsPageUI({ mentors }) {
     body: `February was by far the most productive month of the whole project. Microsoft SSO finally worked (after months of wanting it), the app went live at royalrumble.hseapps.org, and a huge wave of features shipped. ~30 hours outside of school in a single month.`,
     bullets: [
       "Microsoft Entra ID SSO login — live and working",
-      "Deployed to royalrumble.hseapps.org via Netlify",
+      "Deployed to royalrumble.hseapps.org via Vercel",
       "Rebuilt admin + mentor layouts to work with live sessions",
       "SessionProvider moved to root layout; sessionStorage redirect-once pattern",
       "Split Utility Squad and Spirit Session into separate pages",
@@ -271,7 +271,7 @@ const techStack = [
   { name: "Drizzle ORM", icon: "bi-layers-fill", color: "darkBlueText" },
   { name: "Auth.js + Entra ID", icon: "bi-shield-lock-fill", color: "darkGreenText" },
   { name: "Bootstrap 5", icon: "bi-bootstrap-fill", color: "darkBlueText" },
-  { name: "Netlify", icon: "bi-cloud-upload-fill", color: "darkGreenText" },
+  { name: "Vercel", icon: "bi-cloud-upload-fill", color: "darkGreenText" },
 ];
 
 /* ─────────────────────────────────────────────
